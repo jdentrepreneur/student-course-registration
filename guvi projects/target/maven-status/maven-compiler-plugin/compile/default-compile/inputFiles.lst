@@ -1,0 +1,15 @@
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\console\StudentCourseRegistrationConsoleApp.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\controller\CourseController.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\controller\StudentController.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\dto\CourseRequest.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\dto\StudentRequest.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\entity\Course.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\entity\Student.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\exception\BadRequestException.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\exception\GlobalExceptionHandler.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\exception\ResourceNotFoundException.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\repository\CourseRepository.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\repository\StudentRepository.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\service\CourseService.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\service\StudentService.java
+C:\Users\jerwi\Downloads\guvi projects\src\main\java\com\example\studentregistration\StudentCourseRegistrationApplication.java
